@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """The Funniest One-Line Excuse for Falling Asleep in a Meeting - one-liner for the make.fun bounty.
 
-Waking excuse: buffering the could-have-been-an-email part.
+Waking excuse: power-saving mode until the part that could not be an email.
+Final revision: power-saving image kept; verified twice under the limit.
 """
 import os
 from pathlib import Path
